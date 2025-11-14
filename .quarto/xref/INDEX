@@ -1,0 +1,29 @@
+{
+  "research/03_methods.qmd": {
+    "03_methods.html": "ab0fde9b"
+  },
+  "research/04_results.qmd": {
+    "04_results.html": "1351638d"
+  },
+  "research/02_theory.qmd": {
+    "02_theory.html": "ae01fc53"
+  },
+  "research/01_background.qmd": {
+    "01_background.html": "3f11d483"
+  },
+  "index.qmd": {
+    "index.html": "531b7095"
+  },
+  "about.qmd": {
+    "about.html": "0e56f764"
+  },
+  "toolbox/interactive_plots.qmd": {
+    "interactive_plots.html": "81a4332c"
+  },
+  "toolbox/web_scraper.qmd": {
+    "web_scraper.html": "e04a9c3f"
+  },
+  "blog.qmd": {
+    "blog.html": "6117a3af"
+  }
+}

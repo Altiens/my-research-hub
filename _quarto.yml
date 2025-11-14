@@ -1,0 +1,59 @@
+# _quarto.yml - 网站总配置文件
+
+project:
+  type: website
+  output-dir: docs  # 这是GitHub Pages推荐的输出目录名
+
+# 网站的元数据和导航栏设计
+website:
+  title: "John's Research Hub" # 你的网站标题，会显示在浏览器标签页和导航栏左上角
+  
+  # --- 导航栏 (Navbar) ---
+  # 这是你网站的“主干道”
+  navbar:
+    left:
+      - href: index.qmd
+        text: 首页 (Home)
+      
+      # 模块一: 核心研究 (下拉菜单)
+      - text: "核心研究"
+        menu:
+          - text: "1. 背景与问题"
+            href: research/01_background.qmd
+          - text: "2. 理论框架"
+            href: research/02_theory.qmd
+          - text: "3. 数据与方法"
+            href: research/03_methods.qmd
+          - text: "4. 实证结果与机制"
+            href: research/04_results.qmd
+
+      # 模块二: 前沿追踪 (博客)
+      - href: blog.qmd
+        text: "前沿追踪"
+
+      # 模块三: 研究工具箱 (下拉菜单)
+      - text: "研究工具箱"
+        menu:
+          - text: "Python数据爬虫"
+            href: toolbox/web_scraper.qmd
+          - text: "交互式图表 (Plotly)"
+            href: toolbox/interactive_plots.qmd
+    
+    # 导航栏右侧内容
+    right:
+      - icon: github # 一个GitHub图标
+        href: https://github.com/your-username # 在这里换成你的GitHub主页链接
+      - href: about.qmd
+        text: "关于我"
+
+  # 网站页脚
+  page-footer:
+    left: "© 2024 Altiens. All rights reserved."
+    right: "Powered by Quarto"
+
+# 全局格式化选项
+format:
+  html:
+    theme: darkly  # 你可以换成其他主题，如: flatly, journal, darkly
+    css: styles.css
+    toc: true     # 为每个页面自动生成目录 (Table of Contents)
